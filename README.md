@@ -6,7 +6,7 @@
 
 I'm a Computer Science graduate currently specializing in **Data Science**. I enjoy transforming data into meaningful insights through analytics, machine learning, and Python. I'm passionate about continuous learning and building real-world projects that solve practical problems.
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=FaheemaSadhikPV&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 
 </div>
 
