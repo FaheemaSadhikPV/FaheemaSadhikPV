@@ -76,7 +76,7 @@ An AI-powered plagiarism detection system designed to identify textual similarit
 
 ## 💻 AI Shell *(Team Project)*
 
-**Tech Stack:** Python • Llama 3 • Ollama • Subprocess • CLI * Pyttsx3
+**Tech Stack:** Python • Llama 3 • Ollama • Subprocess • CLI 
 
 AI Shell is an intelligent command-line interface that allows users to execute system commands using natural language. It leverages a Large Language Model (LLM) to understand user intent and convert it into executable terminal commands.
 
