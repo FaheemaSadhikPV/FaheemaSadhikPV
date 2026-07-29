@@ -72,6 +72,7 @@ An AI-powered plagiarism detection system designed to identify textual similarit
 - User-friendly interface
 - Collaborative academic project
 
+GitHub:https://github.com/FaheemaSadhikPV/AI-Plagiarism-Checker/blob/main/aiplag.py
 ---
 
 ## 💻 AI Shell *(Team Project)*
